@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Insurance" parallel="none">
+    <test name="Functional Tests">
+        <classes>
+            <class name="Action_items8.Assignment8_Part1" />
+            <class name="Action_items8.Assignment8_Part2"></class>
+        </classes>
+    </test>
+</suite>
